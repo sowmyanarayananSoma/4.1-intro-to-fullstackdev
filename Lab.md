@@ -132,20 +132,6 @@ For each story:
 
 * Break it into smaller tasks if needed
 * Assign tasks to team members
-
----
-
-## Part 5: Reflection (Important)
-
-Answer these questions in a short paragraph:
-
-1. What was difficult about breaking the app into tasks?
-2. What decisions did you have to make during sprint planning?
-3. How would this process change if:
-
-   * You were alone?
-   * You were in a company with 50 developers?
-
 ---
 
 ## What This Lab Is Really Teaching You
